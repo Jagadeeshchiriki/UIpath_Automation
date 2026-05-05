@@ -1,0 +1,6 @@
+{
+  "Name": "First_Automate",
+  "ProjectType": "Process",
+  "Description": "This is my first automation",
+  "MainFile": "Main.xaml"
+}
